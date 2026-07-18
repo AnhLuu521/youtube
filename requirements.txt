@@ -1,23 +1,23 @@
-# Core - Tải video
+# Core - Tải video từ YouTube
 yt-dlp
 
-# Audio separation
+# Tách vocal khỏi nhạc nền
 demucs
 
-# Speech processing
-git+https://github.com/m-bain/whisperx.git
-pyannote.audio
+# Transcribe + word-level timestamps
+stable-ts
+faster-whisper
 
 # Deep learning
 torch
 torchaudio
 
-# Audio manipulation
+# Xử lý audio
 librosa
 soundfile
 pydub
 
-# Utilities
+# Tiện ích
 tqdm
 pandas
 numpy
