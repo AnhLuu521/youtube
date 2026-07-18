@@ -1,0 +1,23 @@
+# Core - Tải video
+yt-dlp
+
+# Audio separation
+demucs
+
+# Speech processing
+git+https://github.com/m-bain/whisperx.git
+pyannote.audio
+
+# Deep learning
+torch
+torchaudio
+
+# Audio manipulation
+librosa
+soundfile
+pydub
+
+# Utilities
+tqdm
+pandas
+numpy
