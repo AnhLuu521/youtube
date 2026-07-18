@@ -31,3 +31,8 @@ models/
 .idea/
 .DS_Store
 Thumbs.db
+
+# ── Script chỉ dùng cục bộ cho Colab/Drive (không đẩy lên repo) ───────
+scripts/find_rclone.py
+scripts/sync_from_drive.py
+scripts/sync_to_drive.py
